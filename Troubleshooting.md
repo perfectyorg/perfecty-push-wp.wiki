@@ -29,7 +29,7 @@ Follow the instructions to install it above, and then deactivate/activate the pl
 
 ### Generating the VAPID keys manually using `openssl`
 
-Run:
+From your WordPress server run:
 
 ```bash
 openssl ecparam -genkey -name prime256v1 -out private_key.pem
