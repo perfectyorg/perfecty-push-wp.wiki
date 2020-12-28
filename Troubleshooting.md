@@ -44,7 +44,7 @@ Once you've created the keys, set those values in Perfecty Push > Settings > Vap
 
 **However, the recommended solution is to install and enable the `gmp` extension.**
 
-## The VAPID keys are missing in Perfecty Push, you need to generate them.
+## The VAPID keys are missing in Perfecty Push. Generate the VAPID keys.
 
 This is due to two reasons:
 - You use PHP 7.2 and you didn't have the `gmp` extension enabled, however now you have it.
