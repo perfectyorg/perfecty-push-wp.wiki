@@ -2,7 +2,7 @@
 
 ## Cannot generate the VAPID keys automatically
 
-This happens if you have PHP <= 7.2 and miss the `gmp` extension. The recommended option is to either upgrade PHP or install and enable the `gmp` extension, however you can generate the VAPID keys manually.
+This happens if you have PHP <= 7.2 and miss the `gmp` extension. Perfecty Push will be disabled until you solve it. The recommended option is to either upgrade PHP or install and enable the `gmp` extension, however you can generate the VAPID keys manually.
 
 To generate the VAPID keys manually using `openssl`:
 
