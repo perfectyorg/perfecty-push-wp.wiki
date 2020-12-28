@@ -50,4 +50,4 @@ This is due to two reasons:
 - You use PHP 7.2 and you didn't have the `gmp` extension enabled, however now you have it.
 - You have deleted the VAPID keys from the Settings.
 
-In any case, you can generate them automatically by deactivating/activating your plugin from the WordPress plugin UI.
+In any case, you can generate them automatically by deactivating/activating your plugin from the WordPress plugin UI (this won't remove your data).
